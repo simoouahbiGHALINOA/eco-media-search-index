@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="SQLite-backed search for media assets, releases, and catalogs.">
+    <title>ECO Media Search Index</title>
+    <style>
+      :root { color-scheme: light; font-family: system-ui, sans-serif; color: #172033; background: #f3f6fb; }
+      body { max-width: 860px; margin: 3rem auto; padding: 0 1.25rem; line-height: 1.65; }
+      main { padding: 2rem; background: white; border: 1px solid #dce4ef; border-radius: 1rem; }
+      h1, h2 { line-height: 1.2; }
+      code { padding: .12rem .35rem; background: #edf2f8; border-radius: .25rem; }
+      pre { overflow-x: auto; padding: 1rem; background: #101a2b; color: #eef4ff; border-radius: .5rem; }
+      a { color: #1459b8; }
+    </style>
+  </head>
+  <body>
+    <main>
+      <h1>ECO Media Search Index</h1>
+      <p>Local, persistent search for media assets, publication releases, and curated catalogs, backed by SQLite.</p>
+      <h2>Weighted search</h2>
+      <p>Terms are case-insensitive. Title matches score 10 points per occurrence, description matches 3, and metadata matches 5. Results include their entity type and stable ID.</p>
+      <pre><code>python -m eco_media_search_index --db media.sqlite3 add-asset --id asset-01 --title "Coastal campaign" --type image --tag summer
+python -m eco_media_search_index --db media.sqlite3 search summer</code></pre>
+      <h2>Features</h2>
+      <ul>
+        <li>Persistent asset, release, catalog, and catalog-membership records.</li>
+        <li>SQLite inverted-term postings updated transactionally with each record.</li>
+        <li>Validated references, release states, media types, dates, and query bounds.</li>
+        <li>Python API and JSON command-line interface; no external runtime dependencies.</li>
+      </ul>
+      <p><a href="architecture.md">Architecture details</a> · <a href="https://github.com/simoouahbiGHALINOA/eco-media-search-index">Source repository</a></p>
+    </main>
+  </body>
+</html>
