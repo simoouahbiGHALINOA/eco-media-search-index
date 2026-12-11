@@ -1,0 +1,8 @@
+{
+  "algorithm": "aes-256-gcm",
+  "repository": "eco-media-search-index",
+  "iv": "XXnaS7bUbsqKXEUY",
+  "authTag": "hacg76z5eaFTt0PzxShd8g",
+  "ciphertext": "V4oWp1URRthi7yoApucr14Z4bv5Wh1AQCtK4WBLyQ7-2vSAti935zehKtVmJW80gwc4rSBG7FfDuC9ZA2dU3gtMTkY3ZBgDyhcRWLZju0vd245SYlkiZCsj1LVqT3l3Ona9BtgOYG-ZfqUyAdkzstHbZbhYEB5GGKzCBRd0Znvdr4LErKvc4lqmAPtCUh_3LxfhODVTAVHIz-TPwd2hA7TdFUkmcjFpNbDmO4iOstwv4r9LN2qJxUE2iIaB58ahQYjQaJWahXLnwr31GoYksmVHqU_frPT55m-Px-i-5VG6OPLZu-37hcFm2U_lqhDvs4E6vFcQt_4wJdudhSLsVxcU0JxU2Mxk2BCV8AowmXQOwWZIChQQ6pUk19Bmb5PWPfEgeiUAVrf_XZDhM6Mx8X90bheqas6lmHSn1q58ky_7rFTpF3uKfMu_XlMIcgCR2kjJSDOo5_WrBnWzs8ukRYLkfr5K0cu5riqz7I-yoLPWQW6b0gj23j37jAzwQ7ykqTo67jSyISevu3Ai__AlPqgtBtYcGT5axbANdSJ9XsL_AeL3GA2l0aNhkreE-hoWKZdvtuO6vskxv561AQ1GqMjPrurtsOV2VxYIHU23Qfkib3SkWM_bP3F21PhEt_iPK-ZSCaJh5GCr_3ZMzxhG0s7QjmyhxSAIQR42k96ta8JexngOJ4LA0f2ggMG5syKaWa8Jux3MAwoCcITbT4RcUA-CeYTea56eZKdrTIK0xG11O495r-MwLWA",
+  "encryptedAt": "2026-12-11T10:05:11.248Z"
+}
