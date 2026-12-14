@@ -95,3 +95,15 @@ for related projects and shared tooling.
 [Repository](https://github.com/simoouahbiGHALINOA/eco-media-search-index) | [README](https://github.com/simoouahbiGHALINOA/eco-media-search-index#readme) | [License](https://github.com/simoouahbiGHALINOA/eco-media-search-index/blob/main/LICENSE.md)
 
 </div>
+
+<!-- ECO-SYS PROFILE START -->
+## 📹 Media Search Index
+
+**About 🎧:** SQLite search for media assets, releases, and catalogs with 🔎 validated records and weighted Python search. | ECO-SYS
+
+📚 **Website:** [https://simoouahbighalinoa.github.io/eco-media-search-index/](https://simoouahbighalinoa.github.io/eco-media-search-index/)
+
+**Contribute 🧰:** Developers, researchers, educators, and community members are invited to explore, share feedback, improve documentation, and propose practical changes through issues and pull requests. 🍿
+
+🐍 **Guiding values:** Open collaboration | clear documentation | reliable, useful software.
+<!-- ECO-SYS PROFILE END -->
